@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/api/v1/japan/overview",
+    "timestamp": "2026-12-23T17:54:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "jp",
+      "name_es": "Japón",
+      "name_en": "Japan",
+      "name_native": "日本 (Nippon / Nihon)",
+      "capital": "Tokio",
+      "iso_code": "JP",
+      "population": 123900000,
+      "area_km2": 377975,
+      "timezone": "Asia/Tokyo",
+      "utc_offset": "+09:00",
+      "currency": {
+        "code": "JPY",
+        "name": "Yen japonés",
+        "symbol": "¥",
+        "approx_rate_to_cop": 27.5
+      },
+      "languages": [
+        "Japonés"
+      ],
+      "calling_code": "+81",
+      "driving_side": "left",
+      "voltage": "100V (Tipo A/B)"
+    },
+    "regions": [
+      {
+        "id": "kanto",
+        "name": "Kantō",
+        "capital_city": "Tokio",
+        "highlights": [
+          "Tokio",
+          "Yokohama",
+          "Nikko",
+          "Kamakura"
+        ],
+        "climate_profile": "Cuatro estaciones marcadas, veranos húmedos e inviernos suaves.",
+        "description": "Centro político, económico, tecnológico y de entretenimiento moderno del país."
+      },
+      {
+        "id": "kansai",
+        "name": "Kansai",
+        "capital_city": "Osaka",
+        "highlights": [
+          "Kioto",
+          "Osaka",
+          "Nara",
+          "Kobe"
+        ],
+        "climate_profile": "Veranos muy calurosos, otoños e inviernos templados.",
+        "description": "Corazón histórico y cultural, famoso por sus templos, santuarios y gastronomía callejera."
+      },
+      {
+        "id": "hokkaido",
+        "name": "Hokkaidō",
+        "capital_city": "Sapporo",
+        "highlights": [
+          "Sapporo",
+          "Niseko",
+          "Furano"
+        ],
+        "climate_profile": "Inviernos largos con abundante nieve; veranos frescos.",
+        "description": "Isla norte conocida por la naturaleza salvaje, deportes de nieve y ramen de miso."
+      },
+      {
+        "id": "kyushu",
+        "name": "Kyūshū",
+        "capital_city": "Fukuoka",
+        "highlights": [
+          "Fukuoka",
+          "Nagasaki",
+          "Kumamoto",
+          "Beppu"
+        ],
+        "climate_profile": "Clima subtropical más cálido durante todo el año.",
+        "description": "Famosa por sus aguas termales (onsen), volcanes activos y ramen tonkotsu."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": true,
+        "type": "Visa de turista (eVISA disponible para estancias cortas)",
+        "max_stay_days": 90,
+        "estimated_processing_days": 5,
+        "notes": "Verificar requisitos vigentes ante la Embajada de Japón en Colombia antes de comprar vuelos."
+      },
+      "best_seasons": [
+        {
+          "season": "Primavera",
+          "months": [
+            "Marzo",
+            "Abril",
+            "Mayo"
+          ],
+          "avg_temp_c": "12-22",
+          "highlight": "Hanami (floración de los cerezos / sakura)"
+        },
+        {
+          "season": "Otoño",
+          "months": [
+            "Septiembre",
+            "Octubre",
+            "Noviembre"
+          ],
+          "avg_temp_c": "14-24",
+          "highlight": "Momiji (hojas rojas y doradas) y clima templado"
+        }
+      ],
+      "transport": [
+        {
+          "name": "Tarjetas IC (Suica, Pasmo, Icoca)",
+          "type": "Metro / Bus / Konbini",
+          "recommended": true,
+          "tip": "Se pueden recargar en efectivo o añadir a Apple Wallet en iPhone."
+        },
+        {
+          "name": "Shinkansen (Tren bala)",
+          "type": "Larga distancia",
+          "recommended": true,
+          "tip": "Ideal para conectar Tokio, Kioto y Osaka."
+        },
+        {
+          "name": "JR Pass",
+          "type": "Pase nacional",
+          "recommended": false,
+          "tip": "Evaluar según el itinerario; tras el aumento de tarifas suele ser más barato comprar boletos individuales."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "No dejar propina en restaurantes o taxis (puede considerarse descortés).",
+        "Quitarse los zapatos al entrar a casas, ryokans y ciertos templos.",
+        "Mantener el silencio y poner el celular en modo vibración en el transporte público.",
+        "No comer ni beber mientras se camina por la calle."
+      ],
+      "signature_dishes": [
+        {
+          "name": "Sushi",
+          "category": "Pescado y arroz"
+        },
+        {
+          "name": "Ramen",
+          "category": "Sopas y fideos"
+        },
+        {
+          "name": "Takoyaki",
+          "category": "Comida callejera"
+        },
+        {
+          "name": "Okonomiyaki",
+          "category": "Plancha / Osaka-Hiroshima"
+        },
+        {
+          "name": "Tempura",
+          "category": "Fritos ligeros"
+        }
+      ]
+    }
+  }
+}

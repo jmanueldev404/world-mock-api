@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/api/v1/blog/posts",
+    "timestamp": "2026-12-23T17:54:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 3,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "post-001",
+      "slug": "costo-de-vida-real-tokio-2026",
+      "title": "Costo de vida real en Tokio: ¿Cuánto se gasta al mes viviendo en un 1K?",
+      "category": "Finanzas y Vivienda",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-18T10:00:00Z",
+      "updated_at": "2026-12-20T08:15:00Z",
+      "read_time_min": 6,
+      "featured": true,
+      "cover_image": "https://cdn.example.com/blog/tokio-1k/cover.webp",
+      "tags": [
+        "tokio",
+        "presupuesto",
+        "alquiler",
+        "vida-diaria"
+      ],
+      "summary": "Un desglose realista de arriendo, servicios, transporte y comida en Tokio viviendo como desarrollador o estudiante.",
+      "sections": [
+        {
+          "heading": "Alquiler mensual y costos fijos",
+          "body": "Un apartamento 1K fuera del anillo central (Yamanote) suele rondar entre ¥70,000 y ¥85,000 al mes. El verdadero reto es el pago inicial."
+        },
+        {
+          "heading": "Alimentación: cocinar vs. konbini",
+          "body": "Comprar en supermercados locales como Gyomu Super o OK Store reduce drásticamente el gasto mensual frente a cenar fuera a diario."
+        }
+      ],
+      "budget_breakdown_jpy": {
+        "rent_1k_apartment": 78000,
+        "utilities": 12000,
+        "internet_and_mobile": 7500,
+        "groceries": 35000,
+        "eating_out_casual": 20000,
+        "transport_commute": 10000,
+        "estimated_total_jpy": 162500
+      },
+      "pros": [
+        "Seguridad extrema a cualquier hora",
+        "Transporte público puntual al segundo",
+        "Comida de excelente calidad en konbini a precios bajos"
+      ],
+      "cons": [
+        "Costos iniciales de alquiler muy altos (key money, depósito, garante)",
+        "Espacios habitacionales bastante reducidos"
+      ],
+      "engagement": {
+        "views": 18420,
+        "likes": 942,
+        "comments_count": 37
+      }
+    },
+    {
+      "id": "post-002",
+      "slug": "trabajar-en-tecnologia-en-japon",
+      "title": "Trabajar como desarrollador en Japón: Cultura laboral y nivel de idioma",
+      "category": "Trabajo y Carrera",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-10T14:30:00Z",
+      "updated_at": "2026-12-10T14:30:00Z",
+      "read_time_min": 8,
+      "featured": false,
+      "cover_image": "https://cdn.example.com/blog/tech-japan/cover.webp",
+      "tags": [
+        "tech",
+        "trabajo",
+        "jlpt",
+        "visa-trabajo"
+      ],
+      "summary": "Diferencias entre startups internacionales y empresas tradicionales japonesas (kaisha) en el sector software.",
+      "sections": [
+        {
+          "heading": "Idioma: inglés vs. japonés",
+          "body": "En startups de Tokio el inglés suele bastar para roles backend o frontend, mientras que en empresas tradicionales se exige JLPT N3 o N2."
+        },
+        {
+          "heading": "Entrevistas y modalidad",
+          "body": "Los procesos suelen incluir pruebas técnicas prácticas y entrevistas de ajuste cultural. El trabajo híbrido se ha consolidado en el sector tech."
+        }
+      ],
+      "key_takeaways": [
+        "Construye un portafolio público con código limpio y documentado en inglés.",
+        "Estudia japonés básico de supervivencia antes de aplicar a empresas locales.",
+        "Revisa opciones de visa de trabajo como Engineer / Specialist in Humanities."
+      ],
+      "engagement": {
+        "views": 12950,
+        "likes": 715,
+        "comments_count": 29
+      }
+    },
+    {
+      "id": "post-003",
+      "slug": "basura-y-konbini-choque-cultural",
+      "title": "Separar la basura y vivir del konbini: Pequeños choques culturales del día a día",
+      "category": "Cultura y Adaptación",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-01T09:15:00Z",
+      "updated_at": "2026-12-01T09:15:00Z",
+      "read_time_min": 5,
+      "featured": false,
+      "cover_image": "https://cdn.example.com/blog/konbini-life/cover.webp",
+      "tags": [
+        "cultura",
+        "konbini",
+        "reciclaje",
+        "consejos"
+      ],
+      "summary": "Lo que nadie te cuenta sobre los días de recolección de basura en Japón y cómo 7-Eleven, Lawson y FamilyMart te salvan la vida.",
+      "sections": [
+        {
+          "heading": "El arte de separar residuos",
+          "body": "Cada barrio tiene su propio calendario para basura quemable, no quemable, plásticos, botellas PET y latas."
+        },
+        {
+          "heading": "Konbini: mucho más que una tienda",
+          "body": "Sirven para pagar recibos de luz y agua, imprimir documentos, retirar dinero en cajeros y recibir paquetes."
+        }
+      ],
+      "key_takeaways": [
+        "Guarda el calendario de basura de tu barrio en la nevera el primer día.",
+        "El lenguaje de cortesía (keigo) en tiendas es repetitivo y se aprende rápido."
+      ],
+      "engagement": {
+        "views": 9640,
+        "likes": 530,
+        "comments_count": 18
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "api_name": "world-mock-api",
+  "version": "1.0.0",
+  "author": "ManuelDev (jmanueldev404)",
+  "license": "ManuelDev NC-BY v1.3",
+  "repository": "https://github.com/jmanueldev404/world-mock-api",
+  "updated_at": "2026-12-23",
+  "countries": [
+    {
+      "id": "japon",
+      "name": "Japón",
+      "name_en": "Japan",
+      "flag": "https://world-mock-api.pages.dev/assets/img/flags/japon.svg",
+      "description": "Información general del país, blog sobre vivir en Japón y calendario de anime.",
+      "endpoints": [
+        {
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/japon/overview.json",
+          "description": "Datos del país, regiones, visas, transporte y etiqueta cultural."
+        },
+        {
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/japon/blog.json",
+          "description": "Artículos sobre costo de vida en Tokio, trabajo en tech y cultura diaria."
+        },
+        {
+          "title": "Anime Calendar (Winter 2027)",
+          "method": "GET",
+          "path": "mock/v1/countries/japon/anime/winter-2027.json",
+          "description": "Estrenos, horarios (JST/COT), estudios, calificaciones y plataformas."
+        }
+      ]
+    }
+  ]
+}

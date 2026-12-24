@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/api/v1/anime/season/winter-2027",
+    "timestamp": "2026-12-23T17:54:00-05:00",
+    "season": "Invierno 2027",
+    "pagination": {
+      "page": 1,
+      "per_page": 20,
+      "total_items": 4,
+      "total_pages": 1
+    }
+  },
+  "filters": {
+    "available_genres": [
+      "Acción",
+      "Fantasía Oscura",
+      "Seinen",
+      "Slice of Life",
+      "Misterio",
+      "Música",
+      "Sci-Fi",
+      "Cyberpunk",
+      "Comedia",
+      "Gastronomía"
+    ],
+    "available_statuses": [
+      "upcoming",
+      "airing",
+      "finished"
+    ]
+  },
+  "data": [
+    {
+      "id": 101,
+      "slug": "kurogane-chronicles-s2",
+      "title": "Kurogane Chronicles: Segunda Temporada",
+      "title_jp": "黒鉄クロニクル 第2期",
+      "type": "TV",
+      "source": "Manga",
+      "studio": "MAPPA",
+      "genres": [
+        "Acción",
+        "Fantasía Oscura",
+        "Seinen"
+      ],
+      "synopsis": "Tras la caída del distrito norte, Ren debe reunir a los antiguos herreros antes del eclipse.",
+      "episodes": {
+        "total": 12,
+        "current": 0,
+        "duration_min": 24
+      },
+      "schedule": {
+        "release_date": "2027-01-08",
+        "broadcast_day": "Viernes",
+        "broadcast_time_jst": "23:30",
+        "broadcast_time_cot": "09:30"
+      },
+      "ratings": {
+        "score": 8.75,
+        "rank": 14,
+        "votes": 48200,
+        "popularity": 9.4
+      },
+      "media": {
+        "cover_url": "https://cdn.example.com/anime/kurogane-s2/cover.webp",
+        "banner_url": "https://cdn.example.com/anime/kurogane-s2/banner.webp",
+        "trailer_url": "https://www.youtube.com/watch?v=example101"
+      },
+      "platforms": [
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "id": 102,
+      "slug": "kyoto-nocturne",
+      "title": "Kyoto Nocturne",
+      "title_jp": "京都ノクターン",
+      "type": "TV",
+      "source": "Novela Ligera",
+      "studio": "Kyoto Animation",
+      "genres": [
+        "Slice of Life",
+        "Misterio",
+        "Música"
+      ],
+      "synopsis": "En un pequeño café de Gion que solo abre de noche, un pianista ayuda a desconocidos a resolver recuerdos olvidados.",
+      "episodes": {
+        "total": 13,
+        "current": 0,
+        "duration_min": 24
+      },
+      "schedule": {
+        "release_date": "2027-01-10",
+        "broadcast_day": "Domingo",
+        "broadcast_time_jst": "22:00",
+        "broadcast_time_cot": "08:00"
+      },
+      "ratings": {
+        "score": 8.32,
+        "rank": 68,
+        "votes": 19500,
+        "popularity": 8.1
+      },
+      "media": {
+        "cover_url": "https://cdn.example.com/anime/kyoto-nocturne/cover.webp",
+        "banner_url": "https://cdn.example.com/anime/kyoto-nocturne/banner.webp",
+        "trailer_url": "https://www.youtube.com/watch?v=example102"
+      },
+      "platforms": [
+        "Crunchyroll"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "id": 103,
+      "slug": "neon-drifter-shibuya",
+      "title": "Neon Drifter Shibuya",
+      "title_jp": "ネオンドリフター渋谷",
+      "type": "TV",
+      "source": "Original",
+      "studio": "Studio Trigger",
+      "genres": [
+        "Sci-Fi",
+        "Cyberpunk",
+        "Acción"
+      ],
+      "synopsis": "En el Tokio subterráneo de 2089, un mensajero en motocicleta intercepta un chip que amenaza a toda la red eléctrica.",
+      "episodes": {
+        "total": 24,
+        "current": 11,
+        "duration_min": 23
+      },
+      "schedule": {
+        "release_date": "2026-10-05",
+        "broadcast_day": "Lunes",
+        "broadcast_time_jst": "00:30",
+        "broadcast_time_cot": "10:30"
+      },
+      "ratings": {
+        "score": 8.91,
+        "rank": 9,
+        "votes": 112400,
+        "popularity": 9.8
+      },
+      "media": {
+        "cover_url": "https://cdn.example.com/anime/neon-drifter/cover.webp",
+        "banner_url": "https://cdn.example.com/anime/neon-drifter/banner.webp",
+        "trailer_url": "https://www.youtube.com/watch?v=example103"
+      },
+      "platforms": [
+        "Netflix",
+        "Disney+"
+      ],
+      "status": "airing"
+    },
+    {
+      "id": 104,
+      "slug": "ramen-to-kuroi-neko",
+      "title": "Un Ramen con el Gato Negro",
+      "title_jp": "ラーメンと黒猫",
+      "type": "TV",
+      "source": "Manga",
+      "studio": "CloverWorks",
+      "genres": [
+        "Comedia",
+        "Gastronomía",
+        "Slice of Life"
+      ],
+      "synopsis": "Un programador agotado encuentra un local de ramen escondido donde el dueño siempre escucha mientras cocina.",
+      "episodes": {
+        "total": 12,
+        "current": 12,
+        "duration_min": 24
+      },
+      "schedule": {
+        "release_date": "2026-10-03",
+        "broadcast_day": "Sábado",
+        "broadcast_time_jst": "21:00",
+        "broadcast_time_cot": "07:00"
+      },
+      "ratings": {
+        "score": 7.94,
+        "rank": 310,
+        "votes": 27600,
+        "popularity": 7.6
+      },
+      "media": {
+        "cover_url": "https://cdn.example.com/anime/ramen-neko/cover.webp",
+        "banner_url": "https://cdn.example.com/anime/ramen-neko/banner.webp",
+        "trailer_url": "https://www.youtube.com/watch?v=example104"
+      },
+      "platforms": [
+        "Crunchyroll"
+      ],
+      "status": "finished"
+    }
+  ]
+}
