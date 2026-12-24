@@ -251,6 +251,21 @@
     position: fixed; left: 0; top: 0; z-index: 50; width: 280px !important;
     transform: translateX(-100%); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   }
+  /* Mobile drawer always shows the full navigation, regardless of desktop collapse state. */
+  .sidebar.collapsed { width: 280px !important; }
+  .sidebar.collapsed .nav-text,
+  .sidebar.collapsed .nav-label,
+  .sidebar.collapsed .sidebar-search-wrap { display: block; }
+  .sidebar.collapsed .sidebar-status { display: flex; }
+  .sidebar.collapsed .version-pill,
+  .sidebar.collapsed .nav-count { display: inline-flex; }
+  .sidebar.collapsed .sidebar-header { flex-direction: row; align-items: flex-start; }
+  .sidebar.collapsed .sidebar-brand-wrap { align-items: flex-start; }
+  .sidebar.collapsed .sidebar-brand .badge-dot { display: block; }
+  .sidebar.collapsed .nav-btn,
+  .sidebar.collapsed .back-btn,
+  .sidebar.collapsed .sidebar-footer-link { justify-content: flex-start; padding: 8px 10px; }
+  .sidebar.collapsed .sidebar-footer { flex-direction: row; align-items: center; }
   .sidebar.open { transform: translateX(0); box-shadow: 24px 0 60px rgba(0, 0, 0, 0.7); }
   .collapse-btn { display: none; }
   .backdrop.open {
