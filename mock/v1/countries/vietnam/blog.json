@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/vietnam/blog.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 1,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "vn-post-001",
+      "slug": "cafe-y-costo-vida-da-nang-2026",
+      "title": "Da Nang: playa, cafés para programar y uno de los costos de vida más bajos de Asia",
+      "category": "Vida y Trabajo Remoto",
+      "author": { "username": "manueldev", "name": "ManuelDev", "role": "Desarrollador / Editor" },
+      "published_at": "2026-12-22T15:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 4,
+      "featured": true,
+      "tags": ["vietnam", "da-nang", "cafe", "presupuesto"],
+      "summary": "Por qué Da Nang se convirtió en una de las ciudades favoritas de desarrolladores remotos en el Sudeste Asiático.",
+      "sections": [
+        {
+          "heading": "Cultura cafetera y ritmo relajado",
+          "body": "La ciudad combina playas amplias, buen internet, comida local deliciosa por menos de $3 USD y menos caos vehicular que Hanói o Saigón."
+        }
+      ],
+      "pros": ["Muy económico en arriendo y comida", "Cafés excelentes en cada cuadra", "Playa dentro de la ciudad"],
+      "cons": ["Temporada de tifones en el centro entre septiembre y noviembre"]
+    }
+  ]
+}

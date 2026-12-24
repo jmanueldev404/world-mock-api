@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/malasia/overview.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "my",
+      "name_es": "Malasia",
+      "name_en": "Malaysia",
+      "name_native": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "iso_code": "MY",
+      "continent": "Sudeste Asiático",
+      "population": 34300000,
+      "area_km2": 330803,
+      "timezone": "Asia/Kuala_Lumpur",
+      "utc_offset": "+08:00",
+      "currency": {
+        "code": "MYR",
+        "name": "Ringgit malayo",
+        "symbol": "RM",
+        "approx_rate_to_cop": 930
+      },
+      "languages": ["Malayo", "Inglés", "Chino", "Tamil"],
+      "calling_code": "+60",
+      "driving_side": "left",
+      "voltage": "240V (Tipo G)"
+    },
+    "regions": [
+      {
+        "id": "kuala-lumpur",
+        "name": "Kuala Lumpur",
+        "capital_city": "Kuala Lumpur",
+        "highlights": ["Torres Petronas", "Batu Caves", "Bukit Bintang"],
+        "climate_profile": "Tropical húmedo todo el año.",
+        "description": "Metrópoli vibrante con rascacielos icónicos, excelente relación calidad-precio y mezcla cultural."
+      },
+      {
+        "id": "penang",
+        "name": "Penang (George Town)",
+        "capital_city": "George Town",
+        "highlights": ["Arte callejero", "Penang Hill", "Templo Kek Lok Si"],
+        "climate_profile": "Cálido y húmedo.",
+        "description": "Capital gastronómica de Malasia, famosa por su centro histórico colonial Patrimonio de la Humanidad."
+      },
+      {
+        "id": "langkawi",
+        "name": "Langkawi",
+        "capital_city": "Kuah",
+        "highlights": ["Sky Bridge", "Playas tropicales", "Manglares"],
+        "climate_profile": "Tropical; temporada seca de diciembre a abril.",
+        "description": "Archipiélago paradisíaco ideal para descansar junto al mar y explorar naturaleza."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": false,
+        "type": "Exención de corta estancia (completar MDAC)",
+        "max_stay_days": 30,
+        "estimated_processing_days": 1,
+        "notes": "Completar el Malaysia Digital Arrival Card (MDAC) en línea antes del viaje."
+      },
+      "best_seasons": [
+        {
+          "season": "Costa oeste seca",
+          "months": ["Diciembre", "Enero", "Febrero", "Marzo"],
+          "avg_temp_c": "25-33",
+          "highlight": "Ideal para Kuala Lumpur, Penang y Langkawi"
+        }
+      ],
+      "transport": [
+        {
+          "name": "Grab",
+          "type": "App de transporte y comida",
+          "recommended": true,
+          "tip": "Muy económica y confiable en todo el país; evita negociar tarifas en taxis."
+        },
+        {
+          "name": "MRT / LRT / Monorail",
+          "type": "Transporte urbano",
+          "recommended": true,
+          "tip": "Práctico para moverse por el centro de Kuala Lumpur."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "Vestir con moderación al visitar mezquitas y templos (hombros y rodillas cubiertos).",
+        "Quitarse los zapatos antes de entrar a viviendas y lugares de culto.",
+        "Usar la mano derecha para entregar dinero o saludar."
+      ],
+      "signature_dishes": [
+        { "name": "Nasi Lemak", "category": "Plato nacional" },
+        { "name": "Char Kway Teow", "category": "Fideos salteados" },
+        { "name": "Satay", "category": "Brochetas a la parrilla" },
+        { "name": "Roti Canai", "category": "Pan plano con curry" }
+      ]
+    }
+  }
+}

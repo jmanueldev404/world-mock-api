@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/singapur/blog.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "sg-post-001",
+      "slug": "comer-barato-en-singapur-hawker-centres",
+      "title": "Cómo comer excelente por menos de S$6 en Singapur: guía de hawker centres",
+      "category": "Gastronomía y Presupuesto",
+      "author": { "username": "manueldev", "name": "ManuelDev", "role": "Desarrollador / Editor" },
+      "published_at": "2026-12-19T08:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 4,
+      "featured": true,
+      "tags": ["singapur", "hawker", "comida", "presupuesto"],
+      "summary": "Aunque Singapur tiene fama de caro, sus patios de comida callejera certificada ofrecen platos inolvidables a precios accesibles.",
+      "sections": [
+        {
+          "heading": "Los mejores hawker centres para empezar",
+          "body": "Maxwell Food Centre, Lau Pa Sat y Tiong Bahru reúnen platos locales chinos, malayos e indios en un solo lugar."
+        }
+      ],
+      "pros": ["Comida segura, variada y económica", "Fácil acceso desde el MRT"],
+      "cons": ["Horarios pico muy concurridos al mediodía", "Calor y humedad en zonas sin aire acondicionado"]
+    },
+    {
+      "id": "sg-post-002",
+      "slug": "singapur-hub-tecnologico-asia",
+      "title": "Por qué Singapur es el hub tecnológico y financiero del Sudeste Asiático",
+      "category": "Tech y Negocios",
+      "author": { "username": "manueldev", "name": "ManuelDev", "role": "Desarrollador / Editor" },
+      "published_at": "2026-12-22T10:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 5,
+      "featured": false,
+      "tags": ["singapur", "tech", "startups", "fintech"],
+      "summary": "Inglés como idioma común, infraestructura digital avanzada y ubicación estratégica para startups regionales.",
+      "sections": [
+        {
+          "heading": "Ecosistema de talento e inversión",
+          "body": "Multinacionales tecnológicas y fondos de venture capital eligen Singapur como sede para operar en toda Asia-Pacífico."
+        }
+      ],
+      "pros": ["Inglés fluido en todo el país", "Trámites digitales rápidos y seguros"],
+      "cons": ["Alquiler y costo de vida elevados"]
+    }
+  ]
+}

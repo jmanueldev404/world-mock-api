@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/tailandia/overview.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "th",
+      "name_es": "Tailandia",
+      "name_en": "Thailand",
+      "name_native": "ประเทศไทย (Prathet Thai)",
+      "capital": "Bangkok",
+      "iso_code": "TH",
+      "continent": "Sudeste Asiático",
+      "population": 71800000,
+      "area_km2": 513120,
+      "timezone": "Asia/Bangkok",
+      "utc_offset": "+07:00",
+      "currency": {
+        "code": "THB",
+        "name": "Baht tailandés",
+        "symbol": "฿",
+        "approx_rate_to_cop": 120
+      },
+      "languages": ["Tailandés"],
+      "calling_code": "+66",
+      "driving_side": "left",
+      "voltage": "220V (Tipo A/B/C)"
+    },
+    "regions": [
+      {
+        "id": "bangkok",
+        "name": "Bangkok",
+        "capital_city": "Bangkok",
+        "highlights": ["Gran Palacio", "Wat Arun", "Chatuchak Market"],
+        "climate_profile": "Caluroso todo el año; época seca de noviembre a febrero.",
+        "description": "Capital vibrante famosa por sus templos dorados, mercados nocturnos, rooftops y comida callejera."
+      },
+      {
+        "id": "chiang-mai",
+        "name": "Chiang Mai",
+        "capital_city": "Chiang Mai",
+        "highlights": ["Ciudad Amurallada", "Doi Suthep", "Mercados nocturnos"],
+        "climate_profile": "Más fresco que Bangkok entre noviembre y enero.",
+        "description": "Centro cultural del norte y uno de los destinos favoritos del mundo para trabajadores remotos."
+      },
+      {
+        "id": "south-islands",
+        "name": "Islas del Sur",
+        "capital_city": "Krabi / Phuket",
+        "highlights": ["Krabi", "Phi Phi", "Koh Samui", "Phuket"],
+        "climate_profile": "Tropical costero.",
+        "description": "Aguas turquesa, acantilados de piedra caliza, buceo y playas icónicas."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": false,
+        "type": "Exención de corta estancia (verificar TDAC/requisitos vigentes)",
+        "max_stay_days": 60,
+        "estimated_processing_days": 1,
+        "notes": "Confirmar requisitos vigentes de entrada y vacuna de fiebre amarilla al viajar desde Colombia."
+      },
+      "best_seasons": [
+        {
+          "season": "Seca y fresca",
+          "months": ["Noviembre", "Diciembre", "Enero", "Febrero"],
+          "avg_temp_c": "22-31",
+          "highlight": "El mejor clima para recorrer ciudades y playas"
+        }
+      ],
+      "transport": [
+        {
+          "name": "BTS Skytrain & MRT",
+          "type": "Metro / Tren elevado",
+          "recommended": true,
+          "tip": "La forma más rápida de evitar el tráfico de Bangkok."
+        },
+        {
+          "name": "Grab / Bolt",
+          "type": "App de transporte",
+          "recommended": true,
+          "tip": "Tarifas claras desde el celular tanto en auto como en moto-taxi."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "Vestir con respeto en templos y quitarse el calzado al entrar.",
+        "Evitar tocar la cabeza de las personas o señalar con los pies.",
+        "Saludar con el gesto tradicional 'wai' (manos juntas)."
+      ],
+      "signature_dishes": [
+        { "name": "Pad Thai", "category": "Fideos salteados" },
+        { "name": "Tom Yum Goong", "category": "Sopa agripicante" },
+        { "name": "Mango Sticky Rice", "category": "Postre tradicional" },
+        { "name": "Green Curry", "category": "Curry tailandés" }
+      ]
+    }
+  }
+}

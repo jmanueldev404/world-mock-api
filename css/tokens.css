@@ -1,0 +1,169 @@
+/* tokens.css — Variables, reset, tipografía y utilidades */
+
+:root {
+  --bg: #07090e;
+  --bg-elevated: #0b0e16;
+  --sidebar: #0a0d14;
+  --surface: #101520;
+  --surface-2: #151b29;
+  --surface-3: #1c2436;
+  --border: #1e2638;
+  --border-strong: #2b3550;
+
+  --text: #eef2f8;
+  --text-soft: #c5cedf;
+  --muted: #8490a6;
+  --subtle: #5c677d;
+
+  --accent: #3b82f6;
+  --accent-bright: #60a5fa;
+  --accent-2: #818cf8;
+  --accent-soft: rgba(59, 130, 246, 0.13);
+  --accent-border: rgba(59, 130, 246, 0.35);
+
+  --green: #10b981;
+  --green-soft: rgba(16, 185, 129, 0.13);
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --red-soft: rgba(239, 68, 68, 0.13);
+
+  /* Resaltado de sintaxis JSON */
+  --syn-key: #7dd3fc;
+  --syn-str: #86efac;
+  --syn-num: #fca5a5;
+  --syn-bool: #f9a8d4;
+  --syn-null: #94a3b8;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --sidebar-w: 272px;
+  --sidebar-w-collapsed: 70px;
+  --shadow-lg: 0 20px 50px -20px rgba(0, 0, 0, 0.65);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(59, 130, 246, 0.12), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 85% 15%, rgba(129, 140, 248, 0.07), transparent 55%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Scrollbars discretas */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #232c40; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #33405c; }
+
+/* Utilidades de texto y layout */
+.mono { font-family: var(--font-mono); }
+.muted { color: var(--muted); }
+.soft { color: var(--text-soft); }
+.small { font-size: 0.82rem; }
+.xs { font-size: 0.74rem; }
+.accent { color: var(--accent-bright); }
+.icon {
+  display: block;
+  flex-shrink: 0;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: opacity 0.15s;
+}
+.nav-btn:hover .icon,
+.nav-btn.active .icon,
+.btn-primary .icon,
+.btn-secondary:hover .icon,
+.btn-small:hover .icon,
+.collapse-btn:hover .icon {
+  opacity: 1;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Tamaños de banderas SVG */
+.flag-img,
+.flag-img-lg,
+.flag-img-xl,
+.flag-inline {
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+.flag-img {
+  width: 20px; height: 14px; border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15);
+}
+.flag-img-lg {
+  width: 44px; height: 30px; border-radius: 5px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+.flag-img-xl {
+  width: 64px; height: 44px; border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+.flag-inline {
+  display: inline-block;
+  width: 14px; height: 10px; border-radius: 2px;
+  margin-right: 5px; vertical-align: -1px;
+}
+
+/* Pantalla de carga inicial y estado de error */
+.boot-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.spinner {
+  width: 28px; height: 28px;
+  border: 2.5px solid var(--border-strong);
+  border-top-color: var(--accent-bright);
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-state {
+  max-width: 520px;
+  margin: 80px auto;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}

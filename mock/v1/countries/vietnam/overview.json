@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/vietnam/overview.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "vn",
+      "name_es": "Vietnam",
+      "name_en": "Vietnam",
+      "name_native": "Việt Nam",
+      "capital": "Hanói",
+      "iso_code": "VN",
+      "continent": "Sudeste Asiático",
+      "population": 100300000,
+      "area_km2": 331212,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "utc_offset": "+07:00",
+      "currency": {
+        "code": "VND",
+        "name": "Dong vietnamita",
+        "symbol": "₫",
+        "approx_rate_to_cop": 0.165
+      },
+      "languages": ["Vietnamita"],
+      "calling_code": "+84",
+      "driving_side": "right",
+      "voltage": "220V (Tipo A/C)"
+    },
+    "regions": [
+      {
+        "id": "hanoi-north",
+        "name": "Hanói & Bahía de Ha Long",
+        "capital_city": "Hanói",
+        "highlights": ["Barrio Antiguo", "Bahía de Ha Long", "Ninh Binh"],
+        "climate_profile": "Inviernos frescos y húmedos; veranos calurosos.",
+        "description": "Cultura milenaria, café de huevo y paisajes icónicos de montañas kársticas sobre el agua."
+      },
+      {
+        "id": "da-nang",
+        "name": "Da Nang & Hoi An",
+        "capital_city": "Da Nang",
+        "highlights": ["Playa My Khe", "Hoi An", "Golden Bridge"],
+        "climate_profile": "Cálido costero; época seca de febrero a agosto.",
+        "description": "Zona costera moderna ideal para estancias largas junto al mar y pueblos iluminados con faroles."
+      },
+      {
+        "id": "ho-chi-minh",
+        "name": "Ciudad Ho Chi Minh",
+        "capital_city": "Ho Chi Minh (Saigón)",
+        "highlights": ["Distrito 1", "Mercado Ben Thanh", "Delta del Mekong"],
+        "climate_profile": "Tropical todo el año.",
+        "description": "Motor económico del sur con ritmo frenético, cafés de especialidad y creciente escena startup."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": true,
+        "type": "e-Visa oficial en línea",
+        "max_stay_days": 90,
+        "estimated_processing_days": 5,
+        "notes": "Solicitar siempre en el portal oficial del gobierno vietnamita."
+      },
+      "best_seasons": [
+        {
+          "season": "Seca y templada",
+          "months": ["Febrero", "Marzo", "Abril"],
+          "avg_temp_c": "20-29",
+          "highlight": "Buen clima simultáneo en norte, centro y sur"
+        }
+      ],
+      "transport": [
+        {
+          "name": "Grab",
+          "type": "App de transporte y comida",
+          "recommended": true,
+          "tip": "Funciona excelente en auto y moto-taxi con precio fijo."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "Cruzar la calle a paso constante y predecible entre las motos.",
+        "Quitarse los zapatos al entrar a casas y algunos templos.",
+        "Preguntar el precio antes de comprar en mercados callejeros."
+      ],
+      "signature_dishes": [
+        { "name": "Phở", "category": "Sopa de fideos de arroz" },
+        { "name": "Bánh mì", "category": "Sándwich vietnamita" },
+        { "name": "Cà phê trứng", "category": "Café con crema de huevo" },
+        { "name": "Gỏi cuốn", "category": "Rollitos frescos" }
+      ]
+    }
+  }
+}

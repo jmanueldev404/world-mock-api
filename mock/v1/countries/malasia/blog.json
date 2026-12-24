@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/malasia/blog.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 1,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "my-post-001",
+      "slug": "kuala-lumpur-nomadas-digitales-2026",
+      "title": "Kuala Lumpur para devs y nómadas digitales: ¿vale la pena?",
+      "category": "Vida y Trabajo Remoto",
+      "author": { "username": "manueldev", "name": "ManuelDev", "role": "Desarrollador / Editor" },
+      "published_at": "2026-12-21T12:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 5,
+      "featured": true,
+      "tags": ["malasia", "kuala-lumpur", "remoto", "presupuesto"],
+      "summary": "Apartamentos modernos con piscina, comida económica, buen inglés y vuelos baratos a toda Asia.",
+      "sections": [
+        {
+          "heading": "Relación calidad-precio difícil de superar",
+          "body": "En barrios como KLCC, Bangsar o Bukit Bintang se consiguen apartamentos modernos por una fracción del precio de Singapur o Tokio."
+        }
+      ],
+      "pros": ["Costo de vida muy competitivo", "Buen nivel de inglés", "Excelente hub aéreo (AirAsia)"],
+      "cons": ["Ciudad poco caminable por calor y tráfico", "Humedad alta todo el año"]
+    }
+  ]
+}

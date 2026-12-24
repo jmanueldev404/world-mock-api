@@ -1,0 +1,5 @@
+/* Entrada única de estilos */
+@import "./tokens.css";
+@import "./layout.css";
+@import "./pages.css";
+@import "./explorer.css";

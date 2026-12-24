@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/tailandia/blog.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 1,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "th-post-001",
+      "slug": "chiang-mai-vs-bangkok-devs-2026",
+      "title": "Chiang Mai vs. Bangkok: ¿qué ciudad elegir si trabajas remoto?",
+      "category": "Vida y Trabajo Remoto",
+      "author": { "username": "manueldev", "name": "ManuelDev", "role": "Desarrollador / Editor" },
+      "published_at": "2026-12-22T09:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 4,
+      "featured": true,
+      "tags": ["tailandia", "bangkok", "chiang-mai", "remoto"],
+      "summary": "Comparamos ritmo urbano, costo de vida, cafés para trabajar y conectividad entre las dos ciudades más populares del país.",
+      "sections": [
+        {
+          "heading": "Tranquilidad vs. energía metropolitana",
+          "body": "Chiang Mai gana en calma, naturaleza cercana y costo de vida bajo; Bangkok destaca por su metro moderno, escena cultural y vuelos internacionales."
+        }
+      ],
+      "pros": ["Gastronomía callejera económica e increíble", "Gran comunidad internacional de devs"],
+      "cons": ["Temporada de lluvias intensa entre junio y octubre", "Calidad del aire variable en el norte (febrero-abril)"]
+    }
+  ]
+}

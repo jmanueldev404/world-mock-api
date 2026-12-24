@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/sur-korea/blog.json",
+    "timestamp": "2026-12-23T20:45:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "kr-post-001",
+      "slug": "vida-en-seul-cafes-transporte-2026",
+      "title": "Vivir y trabajar remoto desde Seúl: internet, cafés y presupuesto",
+      "category": "Vida y Trabajo Remoto",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-20T09:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 5,
+      "featured": true,
+      "tags": ["seul", "remoto", "cafes", "presupuesto"],
+      "summary": "Un repaso práctico de conectividad, barrios recomendados y gastos diarios trabajando con laptop desde Corea del Sur.",
+      "sections": [
+        {
+          "heading": "Conectividad y cultura de cafés",
+          "body": "Seúl ofrece Wi-Fi ultrarrápido casi en cualquier lugar. Barrios como Seongsu, Yeonnam-dong y Gangnam concentran decenas de cafés ideales para programar."
+        }
+      ],
+      "pros": [
+        "Internet de altísima velocidad y estabilidad",
+        "Excelente seguridad y transporte nocturno",
+        "Gran variedad de tiendas de conveniencia 24/7"
+      ],
+      "cons": [
+        "Algunos trámites locales exigen número coreano",
+        "Inviernos bastante fríos entre diciembre y febrero"
+      ]
+    },
+    {
+      "id": "kr-post-002",
+      "slug": "navegar-en-corea-naver-map-kakao",
+      "title": "Por qué necesitas Naver Map o KakaoMap en lugar de Google Maps",
+      "category": "Guía Práctica",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-22T11:30:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 3,
+      "featured": false,
+      "tags": ["corea", "mapas", "apps", "viajes"],
+      "summary": "Google Maps tiene restricciones para rutas a pie y en auto dentro de Corea del Sur; estas dos alternativas resuelven todo.",
+      "sections": [
+        {
+          "heading": "Rutas exactas en transporte público",
+          "body": "Naver Map muestra salidas recomendadas del metro, horarios en tiempo real y funciona muy bien en inglés."
+        }
+      ],
+      "pros": [
+        "Precisión total en vagones y salidas de metro",
+        "Reseñas actualizadas de restaurantes locales"
+      ],
+      "cons": [
+        "Algunas búsquedas responden mejor en coreano"
+      ]
+    }
+  ]
+}

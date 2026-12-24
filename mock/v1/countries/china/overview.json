@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/china/overview.json",
+    "timestamp": "2026-12-23T20:45:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "cn",
+      "name_es": "China",
+      "name_en": "China",
+      "name_native": "中国 (Zhōngguó)",
+      "capital": "Pekín (Beijing)",
+      "iso_code": "CN",
+      "continent": "Asia Oriental",
+      "population": 1409000000,
+      "area_km2": 9596961,
+      "timezone": "Asia/Shanghai",
+      "utc_offset": "+08:00",
+      "currency": {
+        "code": "CNY",
+        "name": "Yuan chino (Renminbi)",
+        "symbol": "¥",
+        "approx_rate_to_cop": 570
+      },
+      "languages": [
+        "Chino mandarín"
+      ],
+      "calling_code": "+86",
+      "driving_side": "right",
+      "voltage": "220V (Tipo A/C/I)"
+    },
+    "regions": [
+      {
+        "id": "north-china",
+        "name": "Norte de China (Huáběi)",
+        "capital_city": "Pekín",
+        "highlights": [
+          "Pekín",
+          "Gran Muralla",
+          "Tianjin"
+        ],
+        "climate_profile": "Inviernos fríos y secos; veranos calurosos.",
+        "description": "Centro político e histórico del país, hogar de la Ciudad Prohibida y tramos icónicos de la Gran Muralla."
+      },
+      {
+        "id": "east-china",
+        "name": "Este de China (Huádōng)",
+        "capital_city": "Shanghái",
+        "highlights": [
+          "Shanghái",
+          "Hangzhou",
+          "Suzhou",
+          "Nankín"
+        ],
+        "climate_profile": "Cuatro estaciones bien marcadas con veranos húmedos.",
+        "description": "Motor financiero y tecnológico, con rascacielos futuristas en Pudong y jardines clásicos en Suzhou."
+      },
+      {
+        "id": "south-china",
+        "name": "Sur de China (Huánán)",
+        "capital_city": "Cantón (Guangzhou)",
+        "highlights": [
+          "Shenzhen",
+          "Cantón",
+          "Guilin",
+          "Yangshuo"
+        ],
+        "climate_profile": "Clima subtropical húmedo durante casi todo el año.",
+        "description": "Ecosistema de hardware global en Shenzhen, gastronomía cantonesa (dim sum) y paisajes kársticos en Guilin."
+      },
+      {
+        "id": "southwest-china",
+        "name": "Suroeste de China (Xīnán)",
+        "capital_city": "Chengdú",
+        "highlights": [
+          "Chengdú",
+          "Chongqing",
+          "Xi'an",
+          "Lijiang"
+        ],
+        "climate_profile": "Templado y nublado en la cuenca de Sichuan.",
+        "description": "Famoso por los pandas gigantes, la cocina picante de Sichuan y el relieve urbano vertical de Chongqing."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": true,
+        "type": "Visa de turista (L)",
+        "max_stay_days": 30,
+        "estimated_processing_days": 7,
+        "notes": "Confirmar requisitos y posibles exenciones vigentes ante la Embajada de China en Colombia."
+      },
+      "best_seasons": [
+        {
+          "season": "Primavera",
+          "months": ["Abril", "Mayo"],
+          "avg_temp_c": "15-24",
+          "highlight": "Clima templado y menor congestión que en feriados nacionales"
+        },
+        {
+          "season": "Otoño",
+          "months": ["Septiembre", "Octubre", "Noviembre"],
+          "avg_temp_c": "14-23",
+          "highlight": "Cielos despejados y colores otoñales en la Gran Muralla"
+        }
+      ],
+      "transport": [
+        {
+          "name": "Tren de alta velocidad (G-train)",
+          "type": "Larga distancia",
+          "recommended": true,
+          "tip": "La red ferroviaria más extensa del mundo; conecta Pekín y Shanghái en ~4.5 horas."
+        },
+        {
+          "name": "Alipay / WeChat Pay",
+          "type": "Pagos digitales",
+          "recommended": true,
+          "tip": "Imprescindibles para metro, restaurantes y comercios; ambos permiten vincular tarjetas extranjeras."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "No dejar propina en restaurantes ni taxis; no forma parte de la costumbre local.",
+        "Llevar siempre el pasaporte para trenes, hoteles y museos principales.",
+        "No clavar los palillos verticalmente dentro del arroz."
+      ],
+      "signature_dishes": [
+        { "name": "Pato laqueado de Pekín", "category": "Asado tradicional" },
+        { "name": "Dim sum", "category": "Bocados cantoneses" },
+        { "name": "Hot pot de Sichuan", "category": "Olla caliente picante" },
+        { "name": "Xiaolongbao", "category": "Empanadillas al vapor" },
+        { "name": "Mapo tofu", "category": "Sichuan" }
+      ]
+    }
+  }
+}

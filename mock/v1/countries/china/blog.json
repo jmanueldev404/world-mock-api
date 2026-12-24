@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/china/blog.json",
+    "timestamp": "2026-12-23T20:45:00-05:00",
+    "pagination": {
+      "page": 1,
+      "per_page": 10,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  },
+  "data": [
+    {
+      "id": "cn-post-001",
+      "slug": "pagos-y-apps-esenciales-china-2026",
+      "title": "Cómo sobrevivir en China sin efectivo: Alipay, WeChat Pay y apps esenciales",
+      "category": "Guía y Tecnología",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-21T10:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 5,
+      "featured": true,
+      "tags": ["china", "alipay", "wechat", "tecnologia", "viajes"],
+      "summary": "Todo lo que necesitas configurar antes de aterrizar en Pekín o Shanghái para pagar, moverte y pedir comida.",
+      "sections": [
+        {
+          "heading": "Pagos móviles desde el primer día",
+          "body": "En la mayoría de ciudades casi todo se paga mediante QR con Alipay o WeChat Pay. Vincular tu tarjeta internacional antes del viaje ahorra tiempo."
+        },
+        {
+          "heading": "Mapas y transporte",
+          "body": "Apps como Amap (Gaode) o Apple Maps funcionan mucho mejor para rutas de metro y tiempos reales dentro de China."
+        }
+      ],
+      "pros": [
+        "Pagos instantáneos incluso en puestos callejeros",
+        "Metro moderno, limpio y muy económico",
+        "Trenes de alta velocidad puntuales"
+      ],
+      "cons": [
+        "Barrera idiomática fuera de zonas turísticas",
+        "Requiere eSIM o VPN para ciertos servicios occidentales"
+      ]
+    },
+    {
+      "id": "cn-post-002",
+      "slug": "shenzhen-capital-hardware-mundo",
+      "title": "Shenzhen: por qué la llaman el Silicon Valley del hardware",
+      "category": "Tech e Industria",
+      "author": {
+        "username": "manueldev",
+        "name": "ManuelDev",
+        "role": "Desarrollador / Editor"
+      },
+      "published_at": "2026-12-22T14:00:00Z",
+      "updated_at": "2026-12-23T09:00:00Z",
+      "read_time_min": 4,
+      "featured": false,
+      "tags": ["shenzhen", "hardware", "electronica", "tech"],
+      "summary": "Un recorrido por Huaqiangbei, el ecosistema de prototipado rápido y las grandes tecnológicas chinas.",
+      "sections": [
+        {
+          "heading": "Velocidad de prototipado",
+          "body": "Lo que en otros países toma semanas en logística, en Shenzhen puede resolverse en una tarde entre proveedores locales de PCB y componentes."
+        }
+      ],
+      "pros": [
+        "Acceso directo a miles de fabricantes y componentes",
+        "Infraestructura urbana moderna y electrificada"
+      ],
+      "cons": [
+        "Ritmo laboral muy intenso en startups locales",
+        "Alta humedad durante el verano"
+      ]
+    }
+  ]
+}

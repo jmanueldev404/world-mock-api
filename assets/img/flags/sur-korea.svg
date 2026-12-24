@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#fff"/>
+  <g transform="translate(450 300) rotate(-33.69)">
+    <g id="taegeuk">
+      <path d="M-150 0a150 150 0 0 1 300 0z" fill="#cd2e3a"/>
+      <path d="M-150 0a150 150 0 0 0 300 0z" fill="#0047a0"/>
+      <circle cx="-75" cy="0" r="75" fill="#cd2e3a"/>
+      <circle cx="75" cy="0" r="75" fill="#0047a0"/>
+    </g>
+    <g fill="#000">
+      <g transform="translate(-262.5 0)">
+        <rect x="-37.5" y="-100" width="25" height="200"/>
+        <rect x="-0" y="-100" width="25" height="200"/>
+        <rect x="37.5" y="-100" width="25" height="200"/>
+      </g>
+      <g transform="translate(262.5 0)">
+        <rect x="-62.5" y="-100" width="25" height="92"/>
+        <rect x="-62.5" y="8" width="25" height="92"/>
+        <rect x="-25" y="-100" width="25" height="92"/>
+        <rect x="-25" y="8" width="25" height="92"/>
+        <rect x="12.5" y="-100" width="25" height="92"/>
+        <rect x="12.5" y="8" width="25" height="92"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(450 300) rotate(33.69)" fill="#000">
+    <g transform="translate(-262.5 0)">
+      <rect x="-37.5" y="-100" width="25" height="200"/>
+      <rect x="0" y="-100" width="25" height="92"/>
+      <rect x="0" y="8" width="25" height="92"/>
+      <rect x="37.5" y="-100" width="25" height="200"/>
+    </g>
+    <g transform="translate(262.5 0)">
+      <rect x="-62.5" y="-100" width="25" height="92"/>
+      <rect x="-62.5" y="8" width="25" height="92"/>
+      <rect x="-25" y="-100" width="25" height="200"/>
+      <rect x="12.5" y="-100" width="25" height="92"/>
+      <rect x="12.5" y="8" width="25" height="92"/>
+    </g>
+  </g>
+</svg>

@@ -1,6 +1,8 @@
 {
   "api_name": "world-mock-api",
   "version": "1.0.0",
+  "schema_version": "1.1",
+  "base_path": "mock/v1",
   "author": "ManuelDev (jmanueldev404)",
   "license": "ManuelDev NC-BY v1.3",
   "repository": "https://github.com/jmanueldev404/world-mock-api",
@@ -8,28 +10,205 @@
   "countries": [
     {
       "id": "japon",
+      "iso_code": "JP",
+      "continent": "Asia Oriental",
       "name": "Japón",
       "name_en": "Japan",
-      "flag": "https://world-mock-api.pages.dev/assets/img/flags/japon.svg",
+      "name_native": "日本",
+      "flag": "assets/img/flags/japon.svg",
       "description": "Información general del país, blog sobre vivir en Japón y calendario de anime.",
       "endpoints": [
         {
+          "id": "japon-overview",
           "title": "Overview",
           "method": "GET",
           "path": "mock/v1/countries/japon/overview.json",
-          "description": "Datos del país, regiones, visas, transporte y etiqueta cultural."
+          "description": "Datos del país, regiones, visas, transporte y etiqueta cultural.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
         },
         {
+          "id": "japon-blog",
           "title": "Blog",
           "method": "GET",
           "path": "mock/v1/countries/japon/blog.json",
-          "description": "Artículos sobre costo de vida en Tokio, trabajo en tech y cultura diaria."
+          "description": "Artículos sobre costo de vida en Tokio, trabajo en tech y cultura diaria.",
+          "tags": ["blog", "tokio", "presupuesto", "vida"]
         },
         {
+          "id": "japon-anime-winter-2027",
           "title": "Anime Calendar (Winter 2027)",
           "method": "GET",
           "path": "mock/v1/countries/japon/anime/winter-2027.json",
-          "description": "Estrenos, horarios (JST/COT), estudios, calificaciones y plataformas."
+          "description": "Estrenos, horarios (JST/COT), estudios, calificaciones y plataformas.",
+          "tags": ["anime", "calendario", "winter-2027"]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "iso_code": "CN",
+      "continent": "Asia Oriental",
+      "name": "China",
+      "name_en": "China",
+      "name_native": "中国",
+      "flag": "assets/img/flags/china.svg",
+      "description": "Datos generales, regiones clave, pagos digitales y guías tecnológicas sobre China.",
+      "endpoints": [
+        {
+          "id": "china-overview",
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/china/overview.json",
+          "description": "Datos del país, regiones, transporte de alta velocidad y etiqueta cultural.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
+        },
+        {
+          "id": "china-blog",
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/china/blog.json",
+          "description": "Artículos sobre pagos móviles (Alipay/WeChat) y el ecosistema tech de Shenzhen.",
+          "tags": ["blog", "tecnologia", "alipay", "shenzhen"]
+        }
+      ]
+    },
+    {
+      "id": "sur-korea",
+      "iso_code": "KR",
+      "continent": "Asia Oriental",
+      "name": "Corea del Sur",
+      "name_en": "South Korea",
+      "name_native": "대한민국",
+      "flag": "assets/img/flags/sur-korea.svg",
+      "description": "Datos generales, ciudades principales, cultura y guías sobre vivir o viajar a Corea del Sur.",
+      "endpoints": [
+        {
+          "id": "sur-korea-overview",
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/sur-korea/overview.json",
+          "description": "Datos del país, Seúl, Busan, Jeju, transporte T-money y gastronomía.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
+        },
+        {
+          "id": "sur-korea-blog",
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/sur-korea/blog.json",
+          "description": "Artículos sobre trabajo remoto en Seúl y apps esenciales (Naver Map / KakaoMap).",
+          "tags": ["blog", "seul", "remoto", "apps"]
+        }
+      ]
+    },
+    {
+      "id": "singapur",
+      "iso_code": "SG",
+      "continent": "Sudeste Asiático",
+      "name": "Singapur",
+      "name_en": "Singapore",
+      "name_native": "新加坡",
+      "flag": "assets/img/flags/singapur.svg",
+      "description": "Ciudad-estado futurista, hub financiero y tecnológico, hawker centres y transporte inteligente.",
+      "endpoints": [
+        {
+          "id": "singapur-overview",
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/singapur/overview.json",
+          "description": "Datos del país, Marina Bay, barrios culturales, Sentosa y transporte MRT.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
+        },
+        {
+          "id": "singapur-blog",
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/singapur/blog.json",
+          "description": "Guías sobre hawker centres económicos y el ecosistema tech de Singapur.",
+          "tags": ["blog", "tech", "comida", "presupuesto"]
+        }
+      ]
+    },
+    {
+      "id": "malasia",
+      "iso_code": "MY",
+      "continent": "Sudeste Asiático",
+      "name": "Malasia",
+      "name_en": "Malaysia",
+      "name_native": "Malaysia",
+      "flag": "assets/img/flags/malasia.svg",
+      "description": "Kuala Lumpur, Penang y Langkawi: multiculturalismo, gastronomía y excelente costo de vida.",
+      "endpoints": [
+        {
+          "id": "malasia-overview",
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/malasia/overview.json",
+          "description": "Datos del país, Kuala Lumpur, Penang, Langkawi, Grab y etiqueta cultural.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
+        },
+        {
+          "id": "malasia-blog",
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/malasia/blog.json",
+          "description": "Artículos sobre vivir y trabajar remoto desde Kuala Lumpur.",
+          "tags": ["blog", "kuala-lumpur", "remoto", "presupuesto"]
+        }
+      ]
+    },
+    {
+      "id": "tailandia",
+      "iso_code": "TH",
+      "continent": "Sudeste Asiático",
+      "name": "Tailandia",
+      "name_en": "Thailand",
+      "name_native": "ประเทศไทย",
+      "flag": "assets/img/flags/tailandia.svg",
+      "description": "Templos en Bangkok, cultura en Chiang Mai, islas tropicales y comida callejera icónica.",
+      "endpoints": [
+        {
+          "id": "tailandia-overview",
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/tailandia/overview.json",
+          "description": "Datos del país, Bangkok, Chiang Mai, islas del sur y gastronomía.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
+        },
+        {
+          "id": "tailandia-blog",
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/tailandia/blog.json",
+          "description": "Comparativa Chiang Mai vs. Bangkok para devs y trabajadores remotos.",
+          "tags": ["blog", "bangkok", "chiang-mai", "remoto"]
+        }
+      ]
+    },
+    {
+      "id": "vietnam",
+      "iso_code": "VN",
+      "continent": "Sudeste Asiático",
+      "name": "Vietnam",
+      "name_en": "Vietnam",
+      "name_native": "Việt Nam",
+      "flag": "assets/img/flags/vietnam.svg",
+      "description": "Hanói, Da Nang, Hoi An y Ho Chi Minh: café de especialidad, paisajes y vida asequible.",
+      "endpoints": [
+        {
+          "id": "vietnam-overview",
+          "title": "Overview",
+          "method": "GET",
+          "path": "mock/v1/countries/vietnam/overview.json",
+          "description": "Datos del país, regiones principales, e-Visa, Grab y platos típicos.",
+          "tags": ["pais", "regiones", "turismo", "cultura"]
+        },
+        {
+          "id": "vietnam-blog",
+          "title": "Blog",
+          "method": "GET",
+          "path": "mock/v1/countries/vietnam/blog.json",
+          "description": "Guía sobre Da Nang, cultura cafetera y costo de vida para devs.",
+          "tags": ["blog", "da-nang", "cafe", "presupuesto"]
         }
       ]
     }

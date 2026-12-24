@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/singapur/overview.json",
+    "timestamp": "2026-12-23T20:52:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "sg",
+      "name_es": "Singapur",
+      "name_en": "Singapore",
+      "name_native": "Singapore / 新加坡 / Singapura",
+      "capital": "Singapur",
+      "iso_code": "SG",
+      "continent": "Sudeste Asiático",
+      "population": 5920000,
+      "area_km2": 734,
+      "timezone": "Asia/Singapore",
+      "utc_offset": "+08:00",
+      "currency": {
+        "code": "SGD",
+        "name": "Dólar de Singapur",
+        "symbol": "S$",
+        "approx_rate_to_cop": 3100
+      },
+      "languages": ["Inglés", "Mandarín", "Malayo", "Tamil"],
+      "calling_code": "+65",
+      "driving_side": "left",
+      "voltage": "230V (Tipo G)"
+    },
+    "regions": [
+      {
+        "id": "marina-bay",
+        "name": "Marina Bay & Centro",
+        "capital_city": "Singapur",
+        "highlights": ["Marina Bay Sands", "Gardens by the Bay", "Merlion Park"],
+        "climate_profile": "Ecuatorial húmedo, 26-32 °C todo el año.",
+        "description": "Distrito financiero y futurista con arquitectura sostenible icónica y jardines verticales."
+      },
+      {
+        "id": "heritage",
+        "name": "Barrios Culturales",
+        "capital_city": "Singapur",
+        "highlights": ["Chinatown", "Little India", "Kampong Glam"],
+        "climate_profile": "Tropical cálido con lluvias breves frecuentes.",
+        "description": "Mosaico multicultural donde conviven templos budistas, mezquitas y gastronomía hawker."
+      },
+      {
+        "id": "sentosa",
+        "name": "Isla de Sentosa",
+        "capital_city": "Singapur",
+        "highlights": ["Universal Studios", "Playa Siloso", "S.E.A. Aquarium"],
+        "climate_profile": "Soleado y húmedo.",
+        "description": "Centro de ocio, playas artificiales y atracciones familiares conectado por monorriel."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": false,
+        "type": "Exención de corta estancia (SG Arrival Card obligatoria)",
+        "max_stay_days": 30,
+        "estimated_processing_days": 1,
+        "notes": "Completar la SG Arrival Card en línea dentro de los 3 días previos a la llegada."
+      },
+      "best_seasons": [
+        {
+          "season": "Seca relativa",
+          "months": ["Febrero", "Marzo", "Abril"],
+          "avg_temp_c": "26-32",
+          "highlight": "Menor precipitación y buena visibilidad urbana"
+        }
+      ],
+      "transport": [
+        {
+          "name": "MRT + SimplyGo",
+          "type": "Metro / Bus",
+          "recommended": true,
+          "tip": "Puedes pagar directo con tarjeta Visa/Mastercard contactless o teléfono sin comprar tarjeta local."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "No comer ni beber dentro del metro (existen multas estrictas).",
+        "Respetar las normas de limpieza y devolver la bandeja en los hawker centres.",
+        "No dejar propina; el servicio suele incluirse en la factura."
+      ],
+      "signature_dishes": [
+        { "name": "Hainanese Chicken Rice", "category": "Plato nacional" },
+        { "name": "Laksa", "category": "Sopa picante de coco" },
+        { "name": "Chilli Crab", "category": "Mariscos" },
+        { "name": "Kaya Toast", "category": "Desayuno tradicional" }
+      ]
+    }
+  }
+}

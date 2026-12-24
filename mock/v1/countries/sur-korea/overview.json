@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "status": "success",
+    "code": 200,
+    "endpoint": "/mock/v1/countries/sur-korea/overview.json",
+    "timestamp": "2026-12-23T20:45:00-05:00",
+    "locale": "es-CO"
+  },
+  "data": {
+    "country": {
+      "id": "kr",
+      "name_es": "Corea del Sur",
+      "name_en": "South Korea",
+      "name_native": "대한민국 (Daehanminguk)",
+      "capital": "Seúl",
+      "iso_code": "KR",
+      "continent": "Asia Oriental",
+      "population": 51700000,
+      "area_km2": 100210,
+      "timezone": "Asia/Seoul",
+      "utc_offset": "+09:00",
+      "currency": {
+        "code": "KRW",
+        "name": "Won surcoreano",
+        "symbol": "₩",
+        "approx_rate_to_cop": 3.1
+      },
+      "languages": [
+        "Coreano"
+      ],
+      "calling_code": "+82",
+      "driving_side": "right",
+      "voltage": "220V (Tipo C/F)"
+    },
+    "regions": [
+      {
+        "id": "seoul-capital",
+        "name": "Área Metropolitana de Seúl",
+        "capital_city": "Seúl",
+        "highlights": [
+          "Seúl",
+          "Gangnam",
+          "Hongdae",
+          "Incheon"
+        ],
+        "climate_profile": "Inviernos fríos; veranos cálidos y lluviosos.",
+        "description": "Capital vibrante donde conviven palacios reales (Gyeongbokgung), cafés de diseño y distritos tecnológicos."
+      },
+      {
+        "id": "busan",
+        "name": "Busan",
+        "capital_city": "Busan",
+        "highlights": [
+          "Haeundae",
+          "Gamcheon Culture Village",
+          "Mercado de Jagalchi"
+        ],
+        "climate_profile": "Costero y más templado que Seúl en invierno.",
+        "description": "Segunda ciudad del país, famosa por sus playas, mariscos frescos y festival internacional de cine."
+      },
+      {
+        "id": "jeju",
+        "name": "Isla de Jeju",
+        "capital_city": "Jeju",
+        "highlights": [
+          "Monte Hallasan",
+          "Seongsan Ilchulbong",
+          "Rutas Olle"
+        ],
+        "climate_profile": "Subtropical con paisajes volcánicos únicos.",
+        "description": "Destino favorito para escapadas de naturaleza, senderismo, playas y cafés frente al mar."
+      },
+      {
+        "id": "gyeongju",
+        "name": "Gyeongju",
+        "capital_city": "Gyeongju",
+        "highlights": [
+          "Templo Bulguksa",
+          "Parque Tumuli",
+          "Estanque Donggung"
+        ],
+        "climate_profile": "Cuatro estaciones bien definidas.",
+        "description": "Antigua capital del reino de Silla, considerada un museo al aire libre de historia coreana."
+      }
+    ],
+    "travel_info": {
+      "visa_for_colombians": {
+        "required": false,
+        "type": "Exención de corta estancia (verificar K-ETA vigente)",
+        "max_stay_days": 90,
+        "estimated_processing_days": 1,
+        "notes": "Confirmar si el registro electrónico K-ETA aplica al momento de viajar."
+      },
+      "best_seasons": [
+        {
+          "season": "Primavera",
+          "months": ["Abril", "Mayo"],
+          "avg_temp_c": "11-21",
+          "highlight": "Cerezos en flor a lo largo del río Han y en Jinhae"
+        },
+        {
+          "season": "Otoño",
+          "months": ["Septiembre", "Octubre", "Noviembre"],
+          "avg_temp_c": "12-22",
+          "highlight": "Follaje dorado y rojo en parques y templos de montaña"
+        }
+      ],
+      "transport": [
+        {
+          "name": "Tarjeta T-money",
+          "type": "Metro / Bus / Tiendas",
+          "recommended": true,
+          "tip": "Se compra y recarga en cualquier tienda de conveniencia (CU, GS25, 7-Eleven)."
+        },
+        {
+          "name": "KTX (Tren bala)",
+          "type": "Larga distancia",
+          "recommended": true,
+          "tip": "Conecta Seúl con Busan en unas 2 horas y 40 minutos."
+        }
+      ]
+    },
+    "culture": {
+      "etiquette_rules": [
+        "Entregar y recibir objetos o pagos con ambas manos en señal de respeto.",
+        "Quitarse los zapatos antes de entrar a viviendas y algunos restaurantes tradicionales.",
+        "No dejar propina; el servicio ya está incluido en el precio."
+      ],
+      "signature_dishes": [
+        { "name": "Bibimbap", "category": "Arroz mixto" },
+        { "name": "Korean BBQ (Samgyeopsal)", "category": "Parrilla en mesa" },
+        { "name": "Tteokbokki", "category": "Comida callejera" },
+        { "name": "Kimchi jjigae", "category": "Estofado picante" },
+        { "name": "Japchae", "category": "Fideos de batata" }
+      ]
+    }
+  }
+}
