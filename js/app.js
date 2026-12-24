@@ -1,4 +1,6 @@
-// Bootstrap compartido por todas las páginas HTML
+// Shared bootstrap for all HTML pages.
+// The data-page attribute and index.json catalog select the view mounted in #app.
+// The shell, navigation, and Explorer are shared across pages.
 
 import { CATALOG_URL, loadJson } from "./core/api.js";
 import { renderIcon } from "./core/icons.js";
@@ -21,7 +23,8 @@ const state = {
   country: null,
   endpointPath: null,
   searchQuery: "",
-  isCollapsed: localStorage.getItem(COLLAPSED_KEY) === "1",
+  // Start collapsed; users can persist the expanded state from other pages.
+  isCollapsed: localStorage.getItem(COLLAPSED_KEY) !== "0",
 };
 
 function resolveDocsParams(catalog) {
@@ -45,7 +48,7 @@ function selectEndpoint(endpointPath) {
 
   state.endpointPath = endpointPath;
 
-  // Actualiza URL sin recargar la página
+  // Update the URL without reloading the page.
   const nextUrl = `docs.html?country=${encodeURIComponent(country.id)}&ep=${encodeURIComponent(endpointPath)}`;
   history.replaceState(null, "", nextUrl);
 
@@ -82,6 +85,7 @@ function toggleSidebarCollapse() {
 }
 
 function renderApp() {
+  // Build the shared structure first; each renderer then fills content-slot.
   const isDocs = currentPage === "docs" && Boolean(state.country);
 
   appRoot.innerHTML = `

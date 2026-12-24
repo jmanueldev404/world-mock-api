@@ -1,4 +1,4 @@
-// Acerca del proyecto, roadmap y licencia (#/about)
+// Project information: authorship, status, roadmap, and catalog license.
 
 import { renderIcon } from "../core/icons.js";
 import { escapeHtml } from "../core/dom.js";

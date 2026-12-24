@@ -61,6 +61,16 @@ world-mock-api/
                 └── anime/winter-2027.json
 ```
 
+### Personalizar el hero
+
+- El contenido de países y endpoints se edita en `mock/v1/index.json`; la portada no inventa métricas de uso.
+- Las tarjetas del carrusel enlazan al país correspondiente (`docs.html?country=<id>`).
+- La ruta de imagen de cada país se configura en el campo `image` de `mock/v1/index.json` (por ejemplo, `assets/img/countries/japon/japon.png`). El carrusel muestra una tarjeta por país y avanza entre países; el fondo del hero sigue el país activo. Si falta una foto, se usa la bandera del país y luego la imagen general como respaldo.
+- Los mocks con imágenes exponen la ruta principal como `image_url`; también se reconocen `image`, `cover_image`, `cover_url`, `banner_url` y `thumbnail_url`. El JSON Explorer crea una galería automática para esas claves. Sustituye los dominios `cdn.example.com` de muestra por rutas locales o URLs reales para cargar las imágenes.
+- El orden del carrusel sigue el orden de `countries` en el catálogo. Las tarjetas de abajo en `js/pages/home.js` se limitan a cuatro países con más endpoints.
+- El título, la descripción y los datos estructurados del hero cambian con el carrusel; la información se carga desde el `overview.json` del país activo.
+- El comportamiento y el tiempo de avance del carrusel están comentados en `js/pages/home.js`; su distribución visual está en `css/pages.css` bajo “Portada”.
+
 ## Endpoints disponibles (`v1`)
 
 | País | Endpoint | Descripción |

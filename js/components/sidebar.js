@@ -1,4 +1,4 @@
-// Barra lateral colapsable, buscador y header móvil
+// Persistent navigation: page links, countries, local filtering, and mobile drawer.
 
 import { renderIcon } from "../core/icons.js";
 import { escapeHtml, filterCountries, filterEndpoints } from "../core/dom.js";
@@ -16,7 +16,7 @@ export function countryHref(countryId, endpointPath = null) {
   return endpointPath ? `${base}&ep=${encodeURIComponent(endpointPath)}` : base;
 }
 
-// Elige un icono SVG acorde al tipo de endpoint
+// Select an SVG icon based on the endpoint type.
 function endpointIcon(ep) {
   const key = `${ep.id || ""} ${ep.title || ""} ${ep.path || ""}`.toLowerCase();
   if (key.includes("overview")) return "globe";
@@ -60,7 +60,7 @@ export function renderSidebar(container, catalog, state, actions) {
 
     const countries = filterCountries(catalog.countries, query);
 
-    // Agrupa los países por continente
+    // Group countries by continent.
     const byContinent = new Map();
     countries.forEach((c) => {
       const group = c.continent || "Otros";
@@ -223,7 +223,7 @@ export function renderSidebar(container, catalog, state, actions) {
   });
   backdropEl.addEventListener("click", closeDrawer);
 
-  // Refiltra solo <nav> para mantener el foco en el input
+  // Rebuild only <nav> so the search input keeps focus.
   container.querySelector("#sidebar-search")?.addEventListener("input", (e) => {
     const query = e.target.value;
     actions.onSearchChange?.(query);

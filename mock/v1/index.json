@@ -15,7 +15,8 @@
       "name": "Japón",
       "name_en": "Japan",
       "name_native": "日本",
-      "flag": "assets/img/flags/japon.svg",
+      "flag": "../assets/img/flags/japon.svg",
+      "image": "../assets/img/countries/japon/japon.png",
       "description": "Información general del país, blog sobre vivir en Japón y calendario de anime.",
       "endpoints": [
         {
@@ -51,7 +52,8 @@
       "name": "China",
       "name_en": "China",
       "name_native": "中国",
-      "flag": "assets/img/flags/china.svg",
+      "flag": "../assets/img/flags/china.svg",
+      "image": "../assets/img/countries/china/china.png",
       "description": "Datos generales, regiones clave, pagos digitales y guías tecnológicas sobre China.",
       "endpoints": [
         {
@@ -79,7 +81,8 @@
       "name": "Corea del Sur",
       "name_en": "South Korea",
       "name_native": "대한민국",
-      "flag": "assets/img/flags/sur-korea.svg",
+      "flag": "../assets/img/flags/sur-korea.svg",
+      "image": "../assets/img/countries/surkorea/sur-korea.png",
       "description": "Datos generales, ciudades principales, cultura y guías sobre vivir o viajar a Corea del Sur.",
       "endpoints": [
         {
@@ -107,7 +110,8 @@
       "name": "Singapur",
       "name_en": "Singapore",
       "name_native": "新加坡",
-      "flag": "assets/img/flags/singapur.svg",
+      "flag": "../assets/img/flags/singapur.svg",
+      "image": "../assets/img/countries/singapur/singapur.png",
       "description": "Ciudad-estado futurista, hub financiero y tecnológico, hawker centres y transporte inteligente.",
       "endpoints": [
         {
@@ -135,7 +139,8 @@
       "name": "Malasia",
       "name_en": "Malaysia",
       "name_native": "Malaysia",
-      "flag": "assets/img/flags/malasia.svg",
+      "flag": "../assets/img/flags/malasia.svg",
+      "image": "../assets/img/countries/malasia/malasia.png",
       "description": "Kuala Lumpur, Penang y Langkawi: multiculturalismo, gastronomía y excelente costo de vida.",
       "endpoints": [
         {
@@ -163,7 +168,8 @@
       "name": "Tailandia",
       "name_en": "Thailand",
       "name_native": "ประเทศไทย",
-      "flag": "assets/img/flags/tailandia.svg",
+      "flag": "../assets/img/flags/tailandia.svg",
+      "image": "../assets/img/countries/tailandia/tailandia.png",
       "description": "Templos en Bangkok, cultura en Chiang Mai, islas tropicales y comida callejera icónica.",
       "endpoints": [
         {
@@ -191,7 +197,8 @@
       "name": "Vietnam",
       "name_en": "Vietnam",
       "name_native": "Việt Nam",
-      "flag": "assets/img/flags/vietnam.svg",
+      "flag": "../assets/img/flags/vietnam.svg",
+      "image": "../assets/img/countries/vietnam/vietnam.png",
       "description": "Hanói, Da Nang, Hoi An y Ho Chi Minh: café de especialidad, paisajes y vida asequible.",
       "endpoints": [
         {

@@ -1,4 +1,4 @@
-// Tabla buscable de todos los endpoints (#/endpoints)
+// Endpoint reference: normalizes catalog routes and filters the table locally.
 
 import { renderIcon } from "../core/icons.js";
 import { toAbsoluteUrl, escapeHtml, copyText } from "../core/dom.js";

@@ -65,7 +65,7 @@
         "popularity": 9.4
       },
       "media": {
-        "cover_url": "https://cdn.example.com/anime/kurogane-s2/cover.webp",
+        "image_url": "https://cdn.example.com/anime/kurogane-s2/cover.webp",
         "banner_url": "https://cdn.example.com/anime/kurogane-s2/banner.webp",
         "trailer_url": "https://www.youtube.com/watch?v=example101"
       },
@@ -107,7 +107,7 @@
         "popularity": 8.1
       },
       "media": {
-        "cover_url": "https://cdn.example.com/anime/kyoto-nocturne/cover.webp",
+        "image_url": "https://cdn.example.com/anime/kyoto-nocturne/cover.webp",
         "banner_url": "https://cdn.example.com/anime/kyoto-nocturne/banner.webp",
         "trailer_url": "https://www.youtube.com/watch?v=example102"
       },
@@ -148,7 +148,7 @@
         "popularity": 9.8
       },
       "media": {
-        "cover_url": "https://cdn.example.com/anime/neon-drifter/cover.webp",
+        "image_url": "https://cdn.example.com/anime/neon-drifter/cover.webp",
         "banner_url": "https://cdn.example.com/anime/neon-drifter/banner.webp",
         "trailer_url": "https://www.youtube.com/watch?v=example103"
       },
@@ -190,7 +190,7 @@
         "popularity": 7.6
       },
       "media": {
-        "cover_url": "https://cdn.example.com/anime/ramen-neko/cover.webp",
+        "image_url": "https://cdn.example.com/anime/ramen-neko/cover.webp",
         "banner_url": "https://cdn.example.com/anime/ramen-neko/banner.webp",
         "trailer_url": "https://www.youtube.com/watch?v=example104"
       },

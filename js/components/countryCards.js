@@ -1,4 +1,4 @@
-// Tarjetas reutilizables de países (enlaces reales a docs.html)
+// Reusable country catalog cards with links to their documentation views.
 
 import { renderIcon } from "../core/icons.js";
 import { escapeHtml } from "../core/dom.js";

@@ -1,18 +1,18 @@
-// Helpers puros de formateo, filtros y utilidades UI
+// Pure formatting, filtering, and UI utility helpers.
 
-// URL absoluta desde ruta relativa
+// Resolve an absolute URL from a relative path.
 export function toAbsoluteUrl(relativePath) {
   return new URL(relativePath, window.location.href).href;
 }
 
-// Formatea bytes a B, KB o MB
+// Format bytes as B, KB, or MB.
 export function formatFileSize(bytes) {
   if (bytes < 1024) return `${bytes} B`;
   const kb = bytes / 1024;
   return kb < 1024 ? `${kb.toFixed(1)} KB` : `${(kb / 1024).toFixed(2)} MB`;
 }
 
-// Escapa HTML para evitar inyección
+// Escape HTML to prevent injection.
 export function escapeHtml(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -21,7 +21,7 @@ export function escapeHtml(value) {
     .replace(/"/g, "&quot;");
 }
 
-// Filtra países por texto
+// Filter countries by text.
 export function filterCountries(countries, query) {
   const q = query.trim().toLowerCase();
   if (!q) return countries;
@@ -37,7 +37,7 @@ export function filterCountries(countries, query) {
   );
 }
 
-// Filtra endpoints por texto
+// Filter endpoints by text.
 export function filterEndpoints(endpoints, query) {
   const q = query.trim().toLowerCase();
   if (!q) return endpoints;
@@ -49,7 +49,7 @@ export function filterEndpoints(endpoints, query) {
   );
 }
 
-// Resalta sintaxis JSON y coincidencias de búsqueda
+// Highlight JSON syntax and search matches.
 export function formatJsonHtml(input, searchTerm = "") {
   const jsonText = typeof input === "string" ? input : JSON.stringify(input, null, 2);
   const escaped = escapeHtml(jsonText);
@@ -83,7 +83,7 @@ export function formatJsonHtml(input, searchTerm = "") {
   return { html, matches };
 }
 
-/** Genera ejemplos de consumo en JavaScript, cURL y Python. */
+/** Build usage examples for JavaScript, cURL, and Python. */
 export function createCodeSnippets(fullUrl) {
   return {
     fetch: `const res = await fetch("${fullUrl}");
@@ -100,7 +100,7 @@ print(payload["meta"], payload["data"])`,
   };
 }
 
-/** Copia texto al portapapeles (con fallback) y muestra feedback en el botón. */
+/** Copy text to the clipboard (with fallback) and show button feedback. */
 export async function copyText(text, buttonEl, restoreHtml) {
   try {
     await navigator.clipboard.writeText(text);
@@ -125,7 +125,7 @@ export async function copyText(text, buttonEl, restoreHtml) {
   }, 1500);
 }
 
-/** Descarga un string JSON como archivo local. */
+/** Download a JSON string as a local file. */
 export function downloadJsonFile(filename, jsonText) {
   const blob = new Blob([jsonText], { type: "application/json;charset=utf-8" });
   const objectUrl = URL.createObjectURL(blob);

@@ -1,4 +1,4 @@
-/* tokens.css — Variables, reset, tipografía y utilidades */
+/* Design tokens, reset, typography, and utilities. */
 
 :root {
   --bg: #07090e;
@@ -27,7 +27,7 @@
   --red: #ef4444;
   --red-soft: rgba(239, 68, 68, 0.13);
 
-  /* Resaltado de sintaxis JSON */
+  /* JSON syntax highlighting. */
   --syn-key: #7dd3fc;
   --syn-str: #86efac;
   --syn-num: #fca5a5;
@@ -72,13 +72,13 @@ body {
   min-height: 100vh;
 }
 
-/* Scrollbars discretas */
+/* Subtle scrollbars. */
 ::-webkit-scrollbar { width: 8px; height: 8px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: #232c40; border-radius: 999px; }
 ::-webkit-scrollbar-thumb:hover { background: #33405c; }
 
-/* Utilidades de texto y layout */
+/* Text and layout utilities. */
 .mono { font-family: var(--font-mono); }
 .muted { color: var(--muted); }
 .soft { color: var(--text-soft); }
@@ -107,7 +107,7 @@ body {
   white-space: nowrap;
 }
 
-/* Tamaños de banderas SVG */
+/* SVG flag sizes. */
 .flag-img,
 .flag-img-lg,
 .flag-img-xl,
@@ -134,7 +134,7 @@ body {
   margin-right: 5px; vertical-align: -1px;
 }
 
-/* Pantalla de carga inicial y estado de error */
+/* Initial loading screen and error state. */
 .boot-screen {
   min-height: 100vh;
   display: flex;

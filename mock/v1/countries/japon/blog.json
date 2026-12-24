@@ -27,7 +27,7 @@
       "updated_at": "2026-12-20T08:15:00Z",
       "read_time_min": 6,
       "featured": true,
-      "cover_image": "https://cdn.example.com/blog/tokio-1k/cover.webp",
+      "image_url": "https://cdn.example.com/blog/tokio-1k/cover.webp",
       "tags": [
         "tokio",
         "presupuesto",
@@ -83,7 +83,7 @@
       "updated_at": "2026-12-10T14:30:00Z",
       "read_time_min": 8,
       "featured": false,
-      "cover_image": "https://cdn.example.com/blog/tech-japan/cover.webp",
+      "image_url": "https://cdn.example.com/blog/tech-japan/cover.webp",
       "tags": [
         "tech",
         "trabajo",
@@ -126,7 +126,7 @@
       "updated_at": "2026-12-01T09:15:00Z",
       "read_time_min": 5,
       "featured": false,
-      "cover_image": "https://cdn.example.com/blog/konbini-life/cover.webp",
+      "image_url": "https://cdn.example.com/blog/konbini-life/cover.webp",
       "tags": [
         "cultura",
         "konbini",

@@ -1,4 +1,4 @@
-// Documentación de un país y endpoints (#/docs/:pais)
+// Country view: presents metadata and connects route selection to the Explorer.
 
 import { renderIcon } from "../core/icons.js";
 import { toAbsoluteUrl, escapeHtml, copyText } from "../core/dom.js";

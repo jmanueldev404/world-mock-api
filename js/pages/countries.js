@@ -1,4 +1,4 @@
-// Catálogo completo de países (countries.html)
+// Country catalog view: combines index data with cards and client-side filters.
 
 import { renderIcon } from "../core/icons.js";
 import { filterCountries } from "../core/dom.js";

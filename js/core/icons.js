@@ -1,20 +1,20 @@
-// Iconos SVG organizados por carpetas en assets/icons/
+// Central registry of local SVG assets for consistent visuals and unique paths.
 
 const ICON_PATHS = {
-  // nav
+  // Navigation icons.
   home: "nav/home.svg",
   grid: "nav/grid.svg",
   code: "nav/code.svg",
   terminal: "nav/terminal.svg",
   globe: "nav/globe.svg",
   layers: "nav/layers.svg",
-  // arrows
+  // Arrow icons.
   arrowLeft: "arrows/arrowLeft.svg",
   arrowRight: "arrows/arrowRight.svg",
   chevronLeft: "arrows/chevronLeft.svg",
   chevronRight: "arrows/chevronRight.svg",
   external: "arrows/external.svg",
-  // actions
+  // Action icons.
   copy: "actions/copy.svg",
   download: "actions/download.svg",
   refresh: "actions/refresh.svg",
@@ -22,7 +22,7 @@ const ICON_PATHS = {
   zap: "actions/zap.svg",
   menu: "actions/menu.svg",
   open: "actions/open.svg",
-  // brands
+  // Brand icons.
   github: "brands/github.svg",
 };
 

@@ -1,4 +1,4 @@
-// Explorador interactivo de respuestas JSON
+// JSON inspection panel: request, HTTP metadata, formatting, snippets, and copy actions.
 
 import { loadJson } from "../core/api.js";
 import { renderIcon } from "../core/icons.js";
@@ -11,6 +11,22 @@ import {
   copyText,
   downloadJsonFile,
 } from "../core/dom.js";
+
+// Find nested image references without changing the original JSON response.
+function collectImageRefs(value, path = [], output = []) {
+  if (Array.isArray(value)) {
+    value.forEach((item, index) => collectImageRefs(item, [...path, String(index)], output));
+  } else if (value && typeof value === "object") {
+    Object.entries(value).forEach(([key, item]) => {
+      const isImageField = /^(image|image_url|cover_image|cover_url|banner_url|thumbnail_url)$/i.test(key);
+      if (isImageField && typeof item === "string" && item.trim()) {
+        output.push({ label: [...path, key].filter((part) => !/^\d+$/.test(part)).join(" · "), url: item.trim() });
+      }
+      if (item && typeof item === "object") collectImageRefs(item, [...path, key], output);
+    });
+  }
+  return output;
+}
 
 export async function renderJsonExplorer(container, endpoint, country) {
   const fullUrl = toAbsoluteUrl(endpoint.path);
@@ -89,7 +105,34 @@ export async function renderJsonExplorer(container, endpoint, country) {
 
     const pre = document.createElement("pre");
     pre.className = "json-out";
-    bodyEl.replaceChildren(pre);
+    const imageRefs = collectImageRefs(response?.data).slice(0, 24);
+    if (imageRefs.length) {
+      const gallery = document.createElement("div");
+      gallery.className = "json-image-gallery";
+      gallery.setAttribute("aria-label", "Imágenes incluidas en la respuesta JSON");
+      const galleryTitle = document.createElement("h3");
+      galleryTitle.textContent = "Imágenes de la respuesta";
+      gallery.append(galleryTitle);
+      imageRefs.forEach(({ label, url }) => {
+        const figure = document.createElement("figure");
+        figure.className = "json-image-item";
+        const image = document.createElement("img");
+        image.loading = "lazy";
+        image.alt = label || "Imagen del recurso";
+        image.src = url;
+        image.addEventListener("error", () => {
+          figure.remove();
+          if (!gallery.querySelector("figure")) gallery.remove();
+        }, { once: true });
+        const caption = document.createElement("figcaption");
+        caption.textContent = label || "Imagen";
+        figure.append(image, caption);
+        gallery.append(figure);
+      });
+      bodyEl.replaceChildren(gallery, pre);
+    } else {
+      bodyEl.replaceChildren(pre);
+    }
 
     const hitsEl = toolbarEl.querySelector("#exp-hits");
     const updateHighlight = () => {

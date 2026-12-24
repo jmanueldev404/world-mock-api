@@ -1,4 +1,4 @@
-// Guía rápida de la API y esquema JSON (#/guide)
+// Technical guide: explains the meta/data contract and shows HTTP usage examples.
 
 import { renderIcon } from "../core/icons.js";
 import { toAbsoluteUrl, escapeHtml, formatJsonHtml, createCodeSnippets, copyText } from "../core/dom.js";
